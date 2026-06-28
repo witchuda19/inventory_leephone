@@ -80,7 +80,7 @@ export default function ProductsCreate({ auth, categories }) {
                                 href={route('admin.products.index')}
                                 className="bg-gray-600 hover:bg-gray-700 text-white px-6 py-2 rounded-lg text-sm font-medium transition-colors duration-200"
                             >
-                                ← กลับไปยังรายการสินค้า
+                                ← Dashboard
                             </Link>
                             <button
                                                 type="submit"
